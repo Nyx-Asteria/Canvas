@@ -1,13 +1,9 @@
-# Development handoff
+# Canvas 2.0.0 development handoff
 
-## Checkpoint: clean rewrite foundation
+## Shared UI foundation
 
-Branch: 2.0.0. Legacy implementation preserved on main and in Git history. This checkpoint intentionally contains documentation only; no inherited implementation, build workflows or assets.
+Ported AppTheme and KiaUi from Comfort 2.0.0 commit 198d5041eb1b3f51c73c619cb61e9c58c3bd1d0b. Only package namespace and explicit forceDark parameter changed; no Comfort dependency. Palette is approximate, not extracted OEM artwork. Namespace is provisional internal Java namespace, not a production package identity decision.
 
-Confirmed design: Canvas; Comfort KiaUI/AppTheme; Kia default, Hyundai Light and Hyundai Dark; fixed sidebar; three-column vertically scrolling galleries; six complete pack cards visible; six icons per preview; nine test packs and twelve test wallpapers; native option; built-in Kia/Hyundai custom packs; USB imports; wallpaper management; reviewed signed community distribution.
+README SVGs are approved visual targets: 29% sidebar, 32-unit header, 38-unit navigation rows, 3 columns by 2 visible gallery rows, fixed Apply footer, selected border and applied checkmark. OEM SystemUI owns status bar. Three independent persistent selections: application theme, icons, wallpaper. USB ZIP data-only imports; no automatic apply. Use real assets for previews; emulator fixtures clearly identified.
 
-Next: inspect Comfort's actual portable components and legacy Canvas implementation before choosing build configuration or copying assets. Verify exact icon/background dimensions from legacy source rather than guessing. Preserve package compatibility and investigate migration separately.
-
-No build or vehicle tests run: no executable implementation exists at this checkpoint. Update this file in every development commit.
-
-README now includes two vector-drawn concept previews under docs/previews. These are documentation assets only, recreated from the agreed gallery layouts, not emulator screenshots. Canvas Community is a proposed separate GitHub Pages project; no repository or website created yet.
+Next: build API19 emulator shell using Comfort's aapt2/javac/d8 approach, add CI and tests; inspect legacy package identity and pinned HMG-API before production packaging. Pin Community registry and implement bounded shared ZIP engine after UI foundation. No production hooks or signing changes. No build or vehicle tests run yet. Update this file every commit.
