@@ -1,15 +1,22 @@
-# HMGAPI Icon Packs
+# Canvas
 
-## RC10 — selectable PNG icon packs
+Native infotainment personalization for Hyundai and Kia Gen5W.
 
-The mod provides two themes for the six HMG-API launcher tiles: **Kia** and **Hyundai**. All twelve plugin icons are separate PNG files stored under `hmgapi-icon-packs/icons/kia/` and `hmgapi-icon-packs/icons/hyundai/`. They are loaded during zygote initialization and applied to the HMG-API launcher entries in memory.
+Canvas 2.0.0 is a clean rewrite of Icon Packs, combining icon collections and wallpapers in a native-looking application.
 
-In HMG-API mod settings, turn **Hyundai icon pack** on for Hyundai, or off for Kia (default). Rebuild/restart for changes to take effect. **Enable icon replacements** disables all replacements when off.
+## Vision
 
-Plugin tiles: HMG-API, NEMESIS, Tile Manager, Comfort, Button Mapper, and Brake Indicator.
+- Original system appearance, bundled Kia and Hyundai custom collections, and imported community packs.
+- Independent icon, wallpaper and application theme selection.
+- Kia, Hyundai Light and Hyundai Dark application themes using Comfort's portable KiaUI and AppTheme.
+- Fixed sidebar and vertically scrolling three-column galleries, with six complete icon pack cards visible and six representative icons per card.
+- USB ZIP imports, strict data-only validation and a future reviewed, signed community gallery.
+- Reliable restoration of native assets.
 
-Factory icons are handled separately through existing launcher hooks and runtime Canvas drawing; factory APKs are never modified. The factory replacements are experimental and depend on the firmware's entry identities and drawable resources. Unmatched icons remain unchanged.
+## Development
 
-The `backup/rc7-before-cleanup` branch preserves the known-working four-icon fallback. CI test packages use temporary signatures.
+Target: Gen5W, Android API 19, 1920 × 720. Emulator fixtures: nine icon packs and twelve wallpapers. Real OEM integration requires vehicle verification.
 
-[Releases](https://github.com/Nyx-Asteria/HMGAPI-Icon-packs/releases)
+See [roadmap](ROADMAP.md) and [development handoff](DEVELOPMENT_HANDOFF.md).
+
+This branch is a new implementation. Legacy releases remain on main. No production functionality is implemented yet.
