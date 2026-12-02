@@ -9,3 +9,5 @@ Confirmed design: Canvas; Comfort KiaUI/AppTheme; Kia default, Hyundai Light and
 Next: inspect Comfort's actual portable components and legacy Canvas implementation before choosing build configuration or copying assets. Verify exact icon/background dimensions from legacy source rather than guessing. Preserve package compatibility and investigate migration separately.
 
 No build or vehicle tests run: no executable implementation exists at this checkpoint. Update this file in every development commit.
+
+README now includes two vector-drawn concept previews under docs/previews. These are documentation assets only, recreated from the agreed gallery layouts, not emulator screenshots. Canvas Community is a proposed separate GitHub Pages project; no repository or website created yet.
