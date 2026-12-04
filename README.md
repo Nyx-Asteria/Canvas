@@ -1,4 +1,10 @@
-# HMGAPI Icon Packs
+<p align="center"><img src="artwork/tile.png" alt="Canvas" width="600"></p>
+
+# Canvas
+
+**Canvas 2.0.0 is in development.** Follow the [rewrite branch](https://github.com/Nyx-Asteria/Canvas/tree/2.0.0) for the planned personalization app. This branch preserves the legacy Icon Packs runtime and historical releases. The SPARK publisher manifest lists Canvas only and deliberately maps no legacy release assets. There is no Canvas download yet.
+
+## Legacy HMGAPI Icon Packs (historical)
 
 ## RC10 — selectable PNG icon packs
 
@@ -12,4 +18,4 @@ Factory icons are handled separately through existing launcher hooks and runtime
 
 The `backup/rc7-before-cleanup` branch preserves the known-working four-icon fallback. CI test packages use temporary signatures.
 
-[Releases](https://github.com/Nyx-Asteria/HMGAPI-Icon-packs/releases)
+[Releases](https://github.com/Nyx-Asteria/Canvas/releases)

@@ -1,8 +1,6 @@
 name: Build HMGAPI Icon Packs
 
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 
 permissions:

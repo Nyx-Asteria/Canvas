@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="0 0 140 140">
+  <defs><linearGradient id="flow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#AA83FF"/><stop offset=".5" stop-color="#EF79B9"/><stop offset="1" stop-color="#FFB378"/></linearGradient><clipPath id="silhouette"><rect width="140" height="140" rx="30"/></clipPath></defs>
+  <g clip-path="url(#silhouette)">
+    <rect width="140" height="140" rx="30" fill="url(#flow)"/>
+    <path d="M140 36C77 36 94 103 0 103V110Q0 140 30 140H110Q140 140 140 110Z" fill="#7168DC"/>
+    <path d="M140 74C83 62 103 140 28 140H110Q140 140 140 110Z" fill="#43C6D3"/>
+  </g>
+</svg>
