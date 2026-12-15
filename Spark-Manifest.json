@@ -9,8 +9,56 @@
       "description": "In-development Gen5W personalization app for custom icon packs and wallpapers. Canvas 2.0.0 is not yet released; legacy Icon Packs builds are not Canvas distributions.",
       "icon": "artwork/icon.png",
       "tile": "artwork/tile.png",
-      "previews": []
+      "previews": [],
+      "longDescription": "Canvas 2.0.0 is an in-development personalization rewrite. The main branch preserves historical Icon Packs code and releases; those assets are not Canvas distributions. No Canvas installation archive is currently available.",
+      "categories": [
+        "nyx-asteria",
+        "hmg-api",
+        "customization"
+      ],
+      "tags": [
+        "Icons",
+        "Wallpapers",
+        "Personalization",
+        "Themes"
+      ],
+      "lifecycle": {
+        "status": "experimental"
+      },
+      "compatibleFrameworks": [
+        {
+          "id": "hmgapi"
+        }
+      ],
+      "documentation": [
+        {
+          "label": "Official documentation",
+          "url": "https://github.com/Nyx-Asteria/Canvas#readme"
+        },
+        {
+          "label": "Release downloads",
+          "url": "https://github.com/Nyx-Asteria/Canvas/releases"
+        },
+        {
+          "label": "Canvas rewrite branch",
+          "url": "https://github.com/Nyx-Asteria/Canvas/tree/2.0.0"
+        }
+      ],
+      "support": [
+        {
+          "label": "Report an issue",
+          "url": "https://github.com/Nyx-Asteria/Canvas/issues"
+        }
+      ],
+      "installationWarnings": [
+        "Do not install historical Icon Packs releases as Canvas. Follow the rewrite branch for development progress."
+      ],
+      "excludedReleases": [
+        "testing-*"
+      ]
     }
   ],
-  "distribution": []
+  "distribution": [],
+  "maintainer": "Nyx-Asteria",
+  "manifestVersion": 2
 }
